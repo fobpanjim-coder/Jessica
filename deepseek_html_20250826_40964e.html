@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India's Electric Vehicle Revolution - Canva Editable</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c2461 0%, #1e3799 30%, #4a69bd 70%, #6a89cc 100%);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            margin-bottom: 30px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(to right, #ffdd00, #fbb034);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #e6e6e6;
+        }
+        
+        .author {
+            font-size: 1.2rem;
+            color: #a4b0be;
+            margin-bottom: 20px;
+        }
+        
+        .intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #e6e6e6;
+        }
+        
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 100%;
+            background: linear-gradient(to bottom, #ffdd00, #fbb034, #ff6b6b);
+            border-radius: 10px;
+        }
+        
+        .timeline-item {
+            width: 50%;
+            padding: 20px 40px;
+            position: relative;
+            margin-bottom: 50px;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-content {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-content {
+            border-left: 5px solid #ffdd00;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-content {
+            border-right: 5px solid #ff6b6b;
+        }
+        
+        .year {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #ffdd00;
+        }
+        
+        .phase {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #fbb034;
+        }
+        
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #e6e6e6;
+        }
+        
+        .milestones {
+            margin-top: 15px;
+        }
+        
+        .milestone {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+        
+        .milestone i {
+            color: #ffdd00;
+            font-size: 1.2rem;
+            margin-right: 10px;
+            margin-top: 4px;
+        }
+        
+        .icon {
+            position: absolute;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #ffdd00 0%, #fbb034 100%);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 0 10px rgba(255, 189, 0, 0.2);
+        }
+        
+        .timeline-item:nth-child(odd) .icon {
+            right: -35px;
+            top: 30px;
+        }
+        
+        .timeline-item:nth-child(even) .icon {
+            left: -35px;
+            top: 30px;
+        }
+        
+        .icon i {
+            font-size: 2rem;
+            color: #0c2461;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 50px 0;
+            text-align: center;
+        }
+        
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            min-width: 200px;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ffdd00;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 1.2rem;
+            color: #a4b0be;
+        }
+        
+        .conclusion {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            border-left: 5px solid #ffdd00;
+        }
+        
+        .conclusion h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #ffdd00;
+        }
+        
+        .conclusion p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #e6e6e6;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #a4b0be;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        @media (max-width: 900px) {
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 80px;
+                padding-right: 20px;
+                left: 0 !important;
+            }
+            
+            .timeline-item:nth-child(odd) .icon,
+            .timeline-item:nth-child(even) .icon {
+                left: 10px;
+                right: auto;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .stats {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .stat-item {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>India's Electric Vehicle Revolution</h1>
+            <p class="subtitle">From early sparks to mainstream momentum: India's journey towards electric mobility</p>
+            <p class="author">By [Your Name], PGDJMC ’25</p>
+        </header>
+        
+        <div class="intro">
+            <p>In the last decade, India's roads have begun to hum with a quieter, cleaner rhythm—the rise of electric vehicles (EVs). What was once dismissed as futuristic fantasy is now a major social and political trend shaping India's mobility landscape.</p>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h2 class="year">2010-2013</h2>
+                    <h3 class="phase">Early Sparks</h3>
+                    <p class="description">The foundation of India's EV journey with initial policies and early market experiments.</p>
+                    <div class="milestones">
+                        <div class="milestone">
+                            <i class="fas fa-bolt"></i>
+                            <span>National Electric Mobility Mission Plan (NEMMP) launched</span>
+                        </div>
+                        <div class="milestone">
+                            <i class="fas fa-car"></i>
+                            <span>Reva (Mahindra) leads with early city-friendly electric cars</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h2 class="year">2015-2017</h2>
+                    <h3 class="phase">Policy Push</h3>
+                    <p class="description">Government initiatives and subsidies kickstart the EV market in India.</p>
+                    <div class="milestones">
+                        <div class="milestone">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            <span>FAME India scheme launched, offering crucial subsidies</span>
+                        </div>
+                        <div class="milestone">
+                            <i class="fas fa-bullseye"></i>
+                            <span>"All new vehicles to be electric by 2030" vision announced</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h2 class="year">2018-2020</h2>
+                    <h3 class="phase">Market Acceleration</h3>
+                    <p class="description">Electric two-wheelers emerge as game-changers with growing consumer adoption.</p>
+                    <div class="milestones">
+                        <div class="milestone">
+                            <i class="fas fa-motorcycle"></i>
+                            <span>Electric 2-wheelers (Ather, Hero) become game-changers</span>
+                        </div>
+                        <div class="milestone">
+                            <i class="fas fa-chart-line"></i>
+                            <span>State-level policies boost sales in Delhi, Maharashtra, Gujarat</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h2 class="year">2021-2023</h2>
+                    <h3 class="phase">Charging the Nation</h3>
+                    <p class="description">Infrastructure expansion and manufacturing boost drive EV adoption across India.</p>
+                    <div class="milestones">
+                        <div class="milestone">
+                            <i class="fas fa-industry"></i>
+                            <span>FAME-II & PLI schemes boost local manufacturing</span>
+                        </div>
+                        <div class="milestone">
+                            <i class="fas fa-battery-full"></i>
+                            <span>EV sales cross 1 million units in 2022</span>
+                        </div>
+                        <div class="milestone">
+                            <i class="fas fa-charging-station"></i>
+                            <span>Tata Power expands nationwide charging infrastructure</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon">
+                    <i class="fas fa-plug"></i>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h2 class="year">2024-2025</h2>
+                    <h3 class="phase">Mainstream Momentum</h3>
+                    <p class="description">EVs become a common sight with expanding model options and growing infrastructure.</p>
+                    <div class="milestones">
+                        <div class="milestone">
+                            <i class="fas fa-car-side"></i>
+                            <span>Tata Nexon EV, MG ZS EV become common sights</span>
+                        </div>
+                        <div class="milestone">
+                            <i class="fas fa-car-battery"></i>
+                            <span>Ola Electric unveils its affordable electric car</span>
+                        </div>
+                        <div class="milestone">
+                            <i class="fas fa-road"></i>
+                            <span>India crosses 3 million registered EVs</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">1M+</div>
+                <div class="stat-label">EVs Sold in 2022</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">3M+</div>
+                <div class="stat-label">Registered EVs in 2025</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">6,800+</div>
+                <div class="stat-label">Charging Stations</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">70%</div>
+                <div class="stat-label">2-Wheeler Share</div>
+            </div>
+        </div>
+        
+        <div class="conclusion">
+            <h2>The Road Ahead</h2>
+            <p>The rise of EVs in India is a story of policy, persistence, and people. It reflects how government incentives, entrepreneurial innovation, and consumer awareness can converge to create lasting change.</p>
+            <p>The next decade will decide whether India becomes a global EV hub or lags behind. For now, the quiet hum of an EV on Goan streets is more than just a ride—it is the sound of India driving into a cleaner future.</p>
+        </div>
+        
+        <footer>
+            <p>Data sourced from industry reports and government publications | Design optimized for Canva editing</p>
+            <p>© 2025 | PGDJMC Project</p>
+        </footer>
+    </div>
+</body>
+</html>
